@@ -14,7 +14,7 @@
 
 "use client";
 
-import { savePreviousDayJobToSalary } from "@/actions/Auto-Create-Salary";
+// import { savePreviousDayJobToSalary } from "@/actions/Auto-Create-Salary";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState, useCallback, useMemo } from "react";
