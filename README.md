@@ -49,3 +49,7 @@ leo中的admin 中userLists jobprogressListsid 及 taskprogressListsid 中要進
 3-9-2025
 
 全bug 龐該解決 放在 git deploy_done_03092025
+
+26/1/2026
+
+用next -v 15.1.11
